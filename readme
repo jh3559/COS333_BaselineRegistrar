@@ -1,0 +1,64 @@
+Your full name and netid and your teammate's full name and netid.
+
+Jianing Huo     netid: jh3558
+Chloe Clerc     netid: cc9830
+
+A paragraph describing your contribution, and another paragraph
+describing your teammate's contribution. Please be thorough; we're
+looking for two substantial paragraphs, not a sentence or two. (If
+you worked alone, then you should skip this section.)
+
+JH: Composed regdetails.py and testregdetails.py. Shared resources with
+my partner. We also looked over each other's code, and explained how our 
+own code works.
+
+CC: Composed regoverviews.py and testoverviews.py. Shared resources 
+with my partner. We also looked over each other's code, explained how
+our own code works.
+
+A description of the help that you received from other people (other
+than the course instructors) while doing the assignment. Write "None"
+to indicate that you received no help from other people (other than
+the course instructors).
+
+Ed discussion:
+    Asked why ref_regdetails.pyc would not run, answered by Bob Dondero
+
+Office hours: 
+    Went to Jocelyn Wang's and Raluca Ghilea's office hours. 
+
+A description of the written sources of information (other than the
+lecture material) that you used while doing the assignment. Write
+"None" to indicate that you used no written sources of information (other than the lecture material).
+
+Tutorial on argparse from geeksforgeeks
+20 Basic SQL Query Examples for Beginners from learnsql.com
+tutorial on SQLite
+https://www.w3schools.com/SQL/func_sqlserver_lower.asp
+tutorial on textwrap: https://docs.python.org/3/library/textwrap.html 
+
+A description of the help that you received from generative AI while
+doing the assignment. Write "None" to indicate that you received no
+help from generative AI.
+
+None
+
+An indication of how much time you spent doing the assignment.
+
+20 hr (added time from both partners)
+
+Your assessment of the assignment: Did it help you to learn? What did
+it help you to learn? Do you have any suggestions for improvement? Etc.
+
+The assignment helped us to learn about basic Python and SQLite
+programming. It was interesting to see how Python and SQLite are 
+connected and how we use a database in programming. We find formatting 
+(especially when it comes to trailing white spaces) tedious, and we 
+wish we did not need to deal with all the tiny details to make the 
+output of our program exactly the same as the reference program.
+
+(Optionally) Any information that will help us to grade your work in
+the most favorable light. In particular you must describe all known
+bugs.
+
+N/A
